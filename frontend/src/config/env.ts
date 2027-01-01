@@ -1,7 +1,14 @@
 import { z } from 'zod';
 
 const envSchema = z.object({
-  VITE_API_BASE_URL: z.string().url(),
+  VITE_API_BASE_URL: z
+    .string()
+    .optional()
+    .default('')
+    .transform((v) => v.trim())
+    .refine((v) => v === '' || z.string().url().safeParse(v).success, {
+      message: 'Must be a valid URL or empty for same-origin',
+    }),
   VITE_APP_NAME: z.string().min(1),
   VITE_DEFAULT_LOCALE: z.string().min(2),
   VITE_DEFAULT_SEED: z.string().min(1),

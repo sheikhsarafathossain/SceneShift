@@ -1,4 +1,22 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM node:22-alpine AS frontend-build
+WORKDIR /frontend
+
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+
+COPY frontend/ ./
+
+ENV VITE_API_BASE_URL="" \
+    VITE_APP_NAME="SceneShift" \
+    VITE_DEFAULT_LOCALE="en-US" \
+    VITE_DEFAULT_SEED="798234156201943" \
+    VITE_DEFAULT_LIKES_AVG="0" \
+    VITE_DEFAULT_REVIEWS_AVG="0" \
+    VITE_PAGE_SIZE="20"
+
+RUN npm run build
+
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS backend-build
 WORKDIR /src
 
 COPY backend/SceneShift.Api.csproj ./
@@ -18,7 +36,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY --from=build /app/publish ./
+COPY --from=backend-build /app/publish ./
+COPY --from=frontend-build /frontend/dist ./wwwroot
 
 ENV LOCALES_DIR=Resources/Locales \
     TRAILER_PLATES_DIR=Resources/TrailerPlates \

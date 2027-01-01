@@ -21,23 +21,46 @@ builder.Services.AddSingleton<ITrailerMediaService, TrailerMediaService>();
 
 builder.Services.AddControllers();
 
-builder.Services.AddCors(options =>
+if (appConfig.AllowedOrigins.Length > 0)
 {
-    options.AddPolicy("FrontendPolicy", policy =>
+    builder.Services.AddCors(options =>
     {
-        policy.WithOrigins(appConfig.AllowedOrigins)
-              .AllowAnyHeader()
-              .AllowAnyMethod()
-              .WithExposedHeaders("Content-Disposition");
+        options.AddPolicy("FrontendPolicy", policy =>
+        {
+            policy.WithOrigins(appConfig.AllowedOrigins)
+                  .AllowAnyHeader()
+                  .AllowAnyMethod()
+                  .WithExposedHeaders("Content-Disposition");
+        });
     });
-});
+}
 
 var app = builder.Build();
 
 // Force fail-fast validation of locale datasets at startup.
 app.Services.GetRequiredService<ILocaleRepository>();
 
-app.UseCors("FrontendPolicy");
+if (appConfig.AllowedOrigins.Length > 0)
+{
+    app.UseCors("FrontendPolicy");
+}
+
+var webRootPath = string.IsNullOrWhiteSpace(app.Environment.WebRootPath)
+    ? Path.Combine(app.Environment.ContentRootPath, "wwwroot")
+    : app.Environment.WebRootPath;
+var hasFrontendBundle = File.Exists(Path.Combine(webRootPath, "index.html"));
+
+if (hasFrontendBundle)
+{
+    app.UseDefaultFiles();
+    app.UseStaticFiles();
+}
+
 app.MapControllers();
+
+if (hasFrontendBundle)
+{
+    app.MapFallbackToFile("index.html");
+}
 
 app.Run();

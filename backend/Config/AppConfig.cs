@@ -25,14 +25,10 @@ public sealed class AppConfig
             Env.Load(envFilePath);
         }
 
-        var allowedOriginsRaw = RequireEnv("ALLOWED_ORIGINS");
-        var allowedOrigins = allowedOriginsRaw
-            .Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
-
-        if (allowedOrigins.Length == 0)
-        {
-            throw new InvalidOperationException("ALLOWED_ORIGINS must specify at least one origin.");
-        }
+        var allowedOriginsRaw = Environment.GetEnvironmentVariable("ALLOWED_ORIGINS");
+        var allowedOrigins = string.IsNullOrWhiteSpace(allowedOriginsRaw)
+            ? Array.Empty<string>()
+            : allowedOriginsRaw.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
 
         var localesDir = ResolvePath(contentRootPath, RequireEnv("LOCALES_DIR"));
         var trailerPlatesDir = ResolvePath(contentRootPath, RequireEnv("TRAILER_PLATES_DIR"));
