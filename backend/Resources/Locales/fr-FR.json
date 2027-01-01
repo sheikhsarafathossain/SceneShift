@@ -1,0 +1,141 @@
+{
+  "code": "fr-FR",
+  "displayName": "Français (France)",
+  "bogusLocale": "fr",
+  "regionBadge": "FR",
+  "textDirection": "ltr",
+  "genres": [
+    "Drame Poétique",
+    "Thriller Cyber",
+    "Comédie d'Action",
+    "Néo-Noir",
+    "Science-Fiction",
+    "Mystère Historique",
+    "Film de Braquage",
+    "Romance Indépendante"
+  ],
+  "titlePatterns": [
+    "{adj} {noun}",
+    "Le {noun} de {place}",
+    "{noun} {suffix}",
+    "L'Écho du {noun}",
+    "Projet {noun} {suffix}"
+  ],
+  "titleAdjectives": [
+    "Lumineux", "Silencieux", "Électrique", "Doré", "Vif", "Éternel", "Solaire", "Astral",
+    "Verre", "Sauvage", "Céleste", "Secret"
+  ],
+  "titleNouns": [
+    "Horizon", "Signal", "Mirage", "Prisme", "Voyageur", "Phare", "Éclat", "Souffle",
+    "Système", "Labyrinthe", "Cadran", "Reflet"
+  ],
+  "titleVerbs": [
+    "Traverser", "Rêver", "Décoder", "Suivre"
+  ],
+  "titlePlaces": [
+    "Paris", "Marseille", "Riviera", "Montmartre", "Bretagne", "Lyon"
+  ],
+  "titleSuffixes": [
+    "Plus", "Zéro", "II", "Prélude", "Infini", "Édition"
+  ],
+  "trailerTaglines": [
+    "CET AUTOMNE",
+    "UNIQUEMENT AU CINÉMA",
+    "UN SIGNAL CHANGE TOUT",
+    "AUCUN RETOUR POSSIBLE",
+    "BIENTÔT EN SALLES"
+  ],
+  "trailerBillingPrefix": "AVEC",
+  "trailerDirectorPrefix": "UN FILM DE",
+  "trailerComingLabel": "PROCHAINEMENT",
+  "movieTypeLabel": "Film",
+  "seriesTypeLabel": "Série",
+  "seasonLabel": "Saison",
+  "seasonsPluralLabel": "Saisons",
+  "episodeLabel": "Ép.",
+  "episodesPluralLabel": "Épisodes",
+  "seriesSubtitleTemplates": [
+    "Origines", "Éclipse", "Convergence", "Rupture", "Horizon", "Heure Zéro"
+  ],
+  "episodePatterns": [
+    "{adj} {noun}",
+    "Vers {place}",
+    "Le {noun} Caché",
+    "Signal de {place}",
+    "Au-delà du {noun}"
+  ],
+  "reviewOutlets": [
+    "Cahiers de Lumière",
+    "CinéScope Paris",
+    "Le Regard Critique",
+    "Revue Grand Écran",
+    "Pellicule Moderne"
+  ],
+  "reviewOpeners": [
+    "Une réussite visuelle d'une rare élégance",
+    "Un rythme soutenu porté par une mise en scène audacieuse",
+    "Une œuvre lumineuse qui mêle tension et émotion",
+    "Un spectacle cinématographique d'une précision remarquable"
+  ],
+  "reviewMiddles": [
+    "sublimé par l'interprétation magnétique de {actor}",
+    "où {actor} illumine chaque plan avec justesse",
+    "porté par {actor} et une bande originale envoûtante",
+    "avec {actor} au sommet de son art"
+  ],
+  "reviewClosers": [
+    "À découvrir absolument sur grand écran.",
+    "Un moment de cinéma inoubliable.",
+    "Une perle de la saison.",
+    "La dernière séquence reste gravée en mémoire."
+  ],
+  "moodLabels": [
+    "Lumière Irisée", "Noir Sarcelle & Ambre", "Éclipse Cramoisie", "Violet Cyber",
+    "Horizon Doré", "Matrice Émeraude", "Prisme Arctique", "Cuivre Industriel",
+    "Synthé Magenta", "Tempête Cobalt", "Crépuscule Rose", "Monochrome Argent"
+  ],
+  "ui": {
+    "appSubtitle": "Vitrine Cinéma & Studio de Bandes-Annonces",
+    "exportPageZip": "Exporter Page {page} ZIP",
+    "renderingPageZip": "Génération ZIP Page {page}...",
+    "modeTable": "Tableau",
+    "modeGallery": "Galerie",
+    "regionLabel": "Région & Langue",
+    "seedLabel": "Graine",
+    "seedPlaceholder": "Saisir une graine",
+    "seedRandomizeTitle": "Générer une graine aléatoire",
+    "likesLabel": "Mentions J'aime",
+    "reviewsLabel": "Critiques",
+    "tableExpandHint": "Cliquez sur une ligne pour afficher l'image fixe, la bande-annonce, les mentions j'aime, les critiques et les saisons.",
+    "updatingLabel": "Mise à jour",
+    "colIndex": "N°",
+    "colTitle": "Titre",
+    "colActors": "Acteurs",
+    "colYear": "Année",
+    "colGenre": "Genre",
+    "directorLabel": "Réalisation :",
+    "releaseLabel": "Sortie :",
+    "castLabel": "Distribution :",
+    "minutesUnit": "min",
+    "minutesShort": "min",
+    "secondsUnit": "s",
+    "showingRecords": "Éléments {from}–{to} (Page {page})",
+    "prevPage": "Précédent",
+    "pageLabel": "Page",
+    "nextPage": "Suivant",
+    "loadingCatalog": "Génération du catalogue cinéma...",
+    "errorCatalog": "Impossible de charger le catalogue :",
+    "loadingGallery": "Préparation de la galerie...",
+    "errorGallery": "Impossible de charger la galerie :",
+    "loadingMore": "Chargement de nouveaux titres...",
+    "playTrailer": "Lire la bande-annonce",
+    "freezeFrame": "Image fixe",
+    "synthesizingTrailer": "Synthèse vidéo et audio de la bande-annonce...",
+    "trailerAlt": "Image fixe de bande-annonce pour {title}",
+    "playTrailerAria": "Lire la bande-annonce de {title}",
+    "reviewsCountLabel": "{count} Critiques",
+    "reviewsTabLabel": "Critiques ({count})",
+    "noReviewsText": "Aucune critique générée pour ce titre avec la moyenne actuelle.",
+    "exportErrorFallback": "Échec de l'exportation de l'archive."
+  }
+}

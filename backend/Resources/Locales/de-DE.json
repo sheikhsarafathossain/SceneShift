@@ -1,0 +1,157 @@
+{
+  "code": "de-DE",
+  "displayName": "Deutsch (Deutschland)",
+  "bogusLocale": "de",
+  "regionBadge": "DE",
+  "textDirection": "ltr",
+  "genres": [
+    "Sci-Fi-Thriller",
+    "Kriminaldrama",
+    "Arthouse-Komödie",
+    "Psychothriller",
+    "Cyberpunk-Krimi",
+    "Historisches Epos",
+    "Abenteuerfilm",
+    "Satire",
+    "Mystery-Drama",
+    "Neon-Noir"
+  ],
+  "titlePatterns": [
+    "{adj} {noun}",
+    "{noun} in {place}",
+    "Das {noun} von {place}",
+    "{noun} {suffix}",
+    "{verb} den {noun}",
+    "{adj} {noun}: {tagline}",
+    "Letzter Zug nach {place}",
+    "Projekt {noun} {suffix}"
+  ],
+  "titleAdjectives": [
+    "Schneller", "Stiller", "Gläserner", "Goldener", "Elektrischer", "Kalter", "Silberner", "Roter",
+    "Verlorener", "Nachtblauer", "Solarer", "Magnetischer", "Wilder", "Geheimer", "Tiefer", "Neuer"
+  ],
+  "titleNouns": [
+    "Horizont", "Kompass", "Schatten", "Puls", "Spiegel", "Tunnel", "Funk", "Falke",
+    "Bahnhof", "Nebel", "Stern", "Klang", "Algorithmus", "Hafen", "Kristall", "Turm"
+  ],
+  "titleVerbs": [
+    "Jage", "Finde", "Öffne", "Breche", "Verfolge", "Entschlüssele", "Träume", "Rette"
+  ],
+  "titlePlaces": [
+    "Berlin", "Hamburg", "Alpenblick", "Nordsee", "Kiel", "Leipzig", "Rheinland", "Sektor Sieben",
+    "München", "Bremen", "Zugspitze", "Elbe"
+  ],
+  "titleSuffixes": [
+    "Plus", "Null", "Erwachen", "II", "Chronik", "Direkt", "Grenzenlos", "Echo", "Final", "Spektrum"
+  ],
+  "trailerTaglines": [
+    "DIESEN HERBST",
+    "NUR IM KINO",
+    "EIN SIGNAL VERÄNDERT ALLES",
+    "KEIN ZURÜCK",
+    "VOR MITTERNACHT",
+    "DEMNÄCHST IN IMAX",
+    "JENSEITS DES HORIZONTS",
+    "DIE ZEIT LÄUFT"
+  ],
+  "trailerBillingPrefix": "MIT",
+  "trailerDirectorPrefix": "EIN FILM VON",
+  "trailerComingLabel": "DEMNÄCHST IM KINO",
+  "movieTypeLabel": "Film",
+  "seriesTypeLabel": "Serie",
+  "seasonLabel": "Staffel",
+  "seasonsPluralLabel": "Staffeln",
+  "episodeLabel": "Fl.",
+  "episodesPluralLabel": "Episoden",
+  "seriesSubtitleTemplates": [
+    "Ursprung", "Schattenzeit", "Konvergenz", "Aufbruch", "Bruchpunkt", "Stunde Null"
+  ],
+  "episodePatterns": [
+    "{adj} {noun}",
+    "Richtung {place}",
+    "Das {noun}-Signal",
+    "Schatten über {place}",
+    "Jenseits von {place}"
+  ],
+  "reviewOutlets": [
+    "KinoBlick Magazin",
+    "Berliner Filmjournal",
+    "Lichtspiel Kritik",
+    "Süddeutsche Filmkultur",
+    "Kamera & Schnitt",
+    "Elbe Kulturblatt",
+    "Studio Nord Rezension",
+    "Zelluloid Rundschau"
+  ],
+  "reviewOpeners": [
+    "Ein packendes Meisterwerk voller Atmosphäre und Präzision",
+    "Kühne Kameraführung trifft auf elektrisierende Spannung",
+    "Eine kluge Genremischung mit überraschend viel Herz",
+    "Bildgewaltig, raffiniert und bis zur letzten Sekunde fesselnd",
+    "Minimalistisches Timing mit maximaler emotionaler Wucht",
+    "Ein atmosphärischer Sog, dem man sich nicht entziehen kann"
+  ],
+  "reviewMiddles": [
+    "getragen von einer beeindruckenden Darstellung durch {actor}",
+    "wobei {actor} jede Szene mit feinem Gespür für Rhythmus prägt",
+    "angeführt von {actor} inmitten einer klanggewaltigen Kulisse",
+    "mit {actor} in einer unvergesslichen, vielschichtigen Hauptrolle",
+    "perfekt ergänzt durch {actor} und eine treibende elektronische Partitur"
+  ],
+  "reviewClosers": [
+    "Pflichtprogramm für die große Leinwand.",
+    "Ein Kinoerlebnis, das noch lange nachhallt.",
+    "Klug inszeniert und visuell absolut makellos.",
+    "Ein Highlight des aktuellen Kinojahres.",
+    "Selten war ein Finale so konsequent und mitreißend."
+  ],
+  "moodLabels": [
+    "Schillerndes Tageslicht", "Petrol & Bernstein Noir", "Karminrote Finsternis", "Cyber-Violett",
+    "Goldener Horizont", "Smaragd-Matrix", "Arktisches Prisma", "Kupfer-Industrie",
+    "Magenta-Synth", "Kobalt-Sturm", "Rosé-Dämmerung", "Silber-Monochrom"
+  ],
+  "ui": {
+    "appSubtitle": "Kino-Schaufenster & Trailer-Studio",
+    "exportPageZip": "Seite {page} als ZIP",
+    "renderingPageZip": "Erstelle ZIP für Seite {page}...",
+    "modeTable": "Tabelle",
+    "modeGallery": "Galerie",
+    "regionLabel": "Region & Sprache",
+    "seedLabel": "Seed",
+    "seedPlaceholder": "Seed eingeben",
+    "seedRandomizeTitle": "Zufälligen Seed erzeugen",
+    "likesLabel": "Gefällt mir",
+    "reviewsLabel": "Kritiken",
+    "tableExpandHint": "Klicken Sie auf eine Zeile, um Standbild, Trailer, Likes, Kritiken und Staffeln anzuzeigen.",
+    "updatingLabel": "Aktualisiere",
+    "colIndex": "Nr.",
+    "colTitle": "Titel",
+    "colActors": "Besetzung",
+    "colYear": "Jahr",
+    "colGenre": "Genre",
+    "directorLabel": "Regie:",
+    "releaseLabel": "Erscheinung:",
+    "castLabel": "Darsteller:",
+    "minutesUnit": "Min.",
+    "minutesShort": "Min.",
+    "secondsUnit": "Sek.",
+    "showingRecords": "Einträge {from}–{to} (Seite {page})",
+    "prevPage": "Zurück",
+    "pageLabel": "Seite",
+    "nextPage": "Weiter",
+    "loadingCatalog": "Erzeuge Kinokatalog...",
+    "errorCatalog": "Katalog konnte nicht geladen werden:",
+    "loadingGallery": "Kuratiere Galerie-Ansicht...",
+    "errorGallery": "Galerie konnte nicht geladen werden:",
+    "loadingMore": "Lade weitere Titel beim Scrollen...",
+    "playTrailer": "Trailer abspielen",
+    "freezeFrame": "Standbild",
+    "synthesizingTrailer": "Erzeuge Trailer-Video & Tonspur...",
+    "trailerAlt": "Trailer-Standbild für {title}",
+    "playTrailerAria": "Trailer abspielen für {title}",
+    "reviewsCountLabel": "{count} Kritiken",
+    "reviewsTabLabel": "Kritiken ({count})",
+    "noReviewsText": "Für diesen Titel wurden beim aktuellen Durchschnitt keine Kritiken erzeugt.",
+    "exportErrorFallback": "Trailer-Archiv konnte nicht exportiert werden."
+  }
+}

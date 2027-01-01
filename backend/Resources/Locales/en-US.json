@@ -1,0 +1,163 @@
+{
+  "code": "en-US",
+  "displayName": "English (USA)",
+  "bogusLocale": "en_US",
+  "regionBadge": "US",
+  "textDirection": "ltr",
+  "genres": [
+    "Sci-Fi Thriller",
+    "Neo-Noir",
+    "Action Comedy",
+    "Psychological Drama",
+    "Cyberpunk Mystery",
+    "Heist Capers",
+    "Cosmic Horror",
+    "Indie Romance",
+    "Historical Epic",
+    "Documentary Satire"
+  ],
+  "titlePatterns": [
+    "{adj} {noun}",
+    "{adj} {noun} {suffix}",
+    "The {adj} {noun}",
+    "{noun} of {place}",
+    "{verb} the {noun}",
+    "{adj} {noun}: {tagline}",
+    "Last {noun} to {place}",
+    "Project {noun} {suffix}"
+  ],
+  "titleAdjectives": [
+    "Fast", "Velvet", "Neon", "Quantum", "Silent", "Midnight", "Glass", "Electric",
+    "Crimson", "Solar", "Hollow", "Golden", "Frozen", "Analog", "Magnetic", "Wild",
+    "Orbital", "Silver", "Broken", "Hyper", "Amber", "Phantom", "Bright", "Lunar"
+  ],
+  "titleNouns": [
+    "Carrot", "Horizon", "Protocol", "Signal", "Drifter", "Mirage", "Engine", "Echo",
+    "Compass", "Velodrome", "Syndicate", "Pendulum", "Cipher", "Harbor", "Comet", "Static",
+    "Lantern", "Canyon", "Circuit", "Chronicle", "Paradox", "Voyager", "Summit", "Prism"
+  ],
+  "titleVerbs": [
+    "Chasing", "Escaping", "Decoding", "Rewiring", "Crossing", "Finding", "Breaking", "Following"
+  ],
+  "titlePlaces": [
+    "Vega", "Nevada", "Catalina", "Orbital Nine", "New Harbor", "Cascadia", "Mojave", "Sector Four",
+    "Brooklyn", "Montauk", "Redwood", "Sierra"
+  ],
+  "titleSuffixes": [
+    "Plus", "Zero", "Reloaded", "Protocol", "II", "DX", "Rising", "Afterlight", "Overdrive", "Prime"
+  ],
+  "trailerTaglines": [
+    "THIS FALL",
+    "IN THEATERS FRIDAY",
+    "ONE SIGNAL CHANGES EVERYTHING",
+    "NO TURNING BACK",
+    "BEFORE MIDNIGHT FALLS",
+    "COMING SOON TO IMAX",
+    "THE FUTURE HAS NO ALIBI",
+    "WITNESS THE SHIFT"
+  ],
+  "trailerBillingPrefix": "STARRING",
+  "trailerDirectorPrefix": "A FILM BY",
+  "trailerComingLabel": "COMING SOON",
+  "movieTypeLabel": "Movie",
+  "seriesTypeLabel": "Series",
+  "seasonLabel": "Season",
+  "seasonsPluralLabel": "Seasons",
+  "episodeLabel": "Ep.",
+  "episodesPluralLabel": "Episodes",
+  "seriesSubtitleTemplates": [
+    "Origins", "Aftermath", "Convergence", "Ascension", "Fracture", "Zero Hour"
+  ],
+  "episodePatterns": [
+    "The {adj} {noun}",
+    "{verb} {place}",
+    "{noun} Protocol",
+    "Signal from {place}",
+    "Beyond the {noun}"
+  ],
+  "reviewOutlets": [
+    "CinemaScope Weekly",
+    "Pacific Film Journal",
+    "Silver Screen Digest",
+    "Metropolis Arts Review",
+    "Reel & Frame",
+    "Independent Critique",
+    "Sunset Boulevard Dispatch",
+    "Celluloid Ledger"
+  ],
+  "reviewOpeners": [
+    "A kinetic triumph of atmosphere and pacing",
+    "An unexpectedly razor-sharp genre reinvention",
+    "Bold cinematography elevates every quiet beat",
+    "Relentless momentum meets genuine emotional weight",
+    "Playful, unpredictable, and visually luminous",
+    "A masterclass in tension that refuses easy answers",
+    "Richly textured world-building with electric chemistry",
+    "Deceptively breezy at first before hitting like thunder"
+  ],
+  "reviewMiddles": [
+    "anchored by a magnetic central turn from {actor}",
+    "with {actor} delivering career-best comedic and dramatic timing",
+    "where {actor} commands the screen in every shadowy sequence",
+    "supported by {actor} in an effortlessly scene-stealing role",
+    "driven by {actor} and a pulsating synth-orchestral score",
+    "framed with crisp anamorphic precision as {actor} navigates the fallout"
+  ],
+  "reviewClosers": [
+    "Essential viewing on the biggest screen you can find.",
+    "You will be humming the final cue all the way home.",
+    "Easily one of the smartest crowd-pleasers of the season.",
+    "Leaves an unforgettable afterimage long after the credits roll.",
+    "A rare spectacle that trusts its audience from frame one.",
+    "Pure movie magic wrapped in razor-sharp craftsmanship."
+  ],
+  "moodLabels": [
+    "Iridescent Daylight", "Teal & Amber Noir", "Crimson Eclipse", "Cyber Violet",
+    "Golden Horizon", "Emerald Matrix", "Arctic Prism", "Copper Industrial",
+    "Magenta Synth", "Cobalt Storm", "Rose Dusk", "Silver Monochrome"
+  ],
+  "ui": {
+    "appSubtitle": "Cinema Showcase & Trailer Studio",
+    "exportPageZip": "Export Page {page} ZIP",
+    "renderingPageZip": "Rendering Page {page} ZIP...",
+    "modeTable": "Table",
+    "modeGallery": "Gallery",
+    "regionLabel": "Region & Language",
+    "seedLabel": "Seed",
+    "seedPlaceholder": "Enter seed",
+    "seedRandomizeTitle": "Generate random seed",
+    "likesLabel": "Likes",
+    "reviewsLabel": "Reviews",
+    "tableExpandHint": "Click any title row to expand its trailer freeze frame, playback, likes, reviews, and seasons.",
+    "updatingLabel": "Updating",
+    "colIndex": "#",
+    "colTitle": "Title",
+    "colActors": "Actors",
+    "colYear": "Year",
+    "colGenre": "Genre",
+    "directorLabel": "Director:",
+    "releaseLabel": "Release:",
+    "castLabel": "Cast:",
+    "minutesUnit": "min",
+    "minutesShort": "m",
+    "secondsUnit": "s",
+    "showingRecords": "Showing records {from}–{to} (Page {page})",
+    "prevPage": "Previous",
+    "pageLabel": "Page",
+    "nextPage": "Next",
+    "loadingCatalog": "Generating cinema catalog...",
+    "errorCatalog": "Unable to load catalog:",
+    "loadingGallery": "Curating gallery showcase...",
+    "errorGallery": "Unable to load gallery:",
+    "loadingMore": "Loading more titles as you scroll...",
+    "playTrailer": "Play Trailer",
+    "freezeFrame": "Freeze Frame",
+    "synthesizingTrailer": "Synthesizing trailer video & audio...",
+    "trailerAlt": "Trailer freeze frame for {title}",
+    "playTrailerAria": "Play trailer for {title}",
+    "reviewsCountLabel": "{count} Reviews",
+    "reviewsTabLabel": "Reviews ({count})",
+    "noReviewsText": "No critic reviews generated for this title at the current average.",
+    "exportErrorFallback": "Failed to export trailer archive."
+  }
+}

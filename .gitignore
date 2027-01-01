@@ -1,0 +1,21 @@
+# Dependencies & Build Artifacts
+node_modules/
+frontend/dist/
+frontend/.vite/
+backend/bin/
+backend/obj/
+backend/cache/
+
+# Environment Files
+.env
+**/.env
+!**/.env.example
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

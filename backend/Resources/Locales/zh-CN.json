@@ -1,0 +1,150 @@
+{
+  "code": "zh-CN",
+  "displayName": "中文 (中国)",
+  "bogusLocale": "zh_CN",
+  "regionBadge": "CN",
+  "textDirection": "ltr",
+  "genres": [
+    "科幻惊悚",
+    "新黑色电影",
+    "动作喜剧",
+    "心理剧情",
+    "赛博朋克悬疑",
+    "高智商劫案",
+    "宇宙恐怖",
+    "独立爱情",
+    "历史史诗",
+    "讽刺纪录片"
+  ],
+  "titlePatterns": [
+    "{adj}{noun}",
+    "{adj}{noun}{suffix}",
+    "{place}的{noun}",
+    "{noun}：{tagline}",
+    "代号{noun}{suffix}",
+    "最后的{noun}",
+    "跨越{place}"
+  ],
+  "titleAdjectives": [
+    "极速", "静谧", "霓虹", "量子", "午夜", "琉璃", "黄金", "冰封",
+    "深蓝", "炽烈", "磁力", "幽灵", "银河", "琥珀", "苍穹", "幻影"
+  ],
+  "titleNouns": [
+    "地平线", "信号", "镜像", "星辰", "罗盘", "回声", "密钥", "港湾",
+    "引擎", "灯塔", "悖论", "风暴", "黎明", "棱镜", "方舟", "迷宫"
+  ],
+  "titleVerbs": [
+    "追寻", "解码", "穿越", "重塑", "守望"
+  ],
+  "titlePlaces": [
+    "上海", "天际线", "九号轨道", "北境", "珊瑚海", "长安", "迷雾港", "第四星区"
+  ],
+  "titleSuffixes": [
+    "升级版", "零号", "Ⅱ", "觉醒", "终章", "纪元", "极光"
+  ],
+  "trailerTaglines": [
+    "今秋献映",
+    "影院独家巨献",
+    "一个信号改变一切",
+    "再无退路",
+    "黎明之前",
+    "即将震撼登陆",
+    "未来没有退路"
+  ],
+  "trailerBillingPrefix": "领衔主演",
+  "trailerDirectorPrefix": "导演作品",
+  "trailerComingLabel": "敬请期待",
+  "movieTypeLabel": "电影",
+  "seriesTypeLabel": "剧集",
+  "seasonLabel": "第",
+  "seasonsPluralLabel": "季",
+  "episodeLabel": "集",
+  "episodesPluralLabel": "集",
+  "seriesSubtitleTemplates": [
+    "起源", "余波", "交汇", "破晓", "裂痕", "零点时刻"
+  ],
+  "episodePatterns": [
+    "{adj}{noun}",
+    "前往{place}",
+    "{noun}协议",
+    "来自{place}的信号",
+    "越过{noun}"
+  ],
+  "reviewOutlets": [
+    "银幕周刊",
+    "光影评论",
+    "东方电影志",
+    "胶片与帧",
+    "都市文艺报",
+    "独立影评",
+    "星辰视界"
+  ],
+  "reviewOpeners": [
+    "视听美学与叙事节奏完美融合的惊艳之作",
+    "极具突破性的类型重塑，每一帧都充满张力",
+    "磅礴的摄影调度赋予了平静时刻深刻的情感重量",
+    "扣人心弦的节奏推进与细腻的人性刻画相得益彰",
+    "光影质感出众，结局令人久久难以忘怀"
+  ],
+  "reviewMiddles": [
+    "由{actor}贡献了极具魅力的灵魂演绎",
+    "其中{actor}在每个镜头中都展现出惊人的掌控力",
+    "搭配{actor}克制而富有爆发力的表演",
+    "在{actor}的引领与震撼合成器配乐的烘托下"
+  ],
+  "reviewClosers": [
+    "绝对值得在大银幕上体验的年度佳作。",
+    "散场后主题旋律依然在脑海回响。",
+    "兼具娱乐性与深度的匠心之作。",
+    "纯粹的电影魔力，不容错过。"
+  ],
+  "moodLabels": [
+    "虹彩日光", "青橙暗夜", "绯红日蚀", "赛博紫光",
+    "金色地平线", "翡翠矩阵", "极地棱镜", "古铜工业",
+    "洋红合成", "钴蓝风暴", "玫瑰黄昏", "银灰黑白"
+  ],
+  "ui": {
+    "appSubtitle": "影视橱窗与预告片工坊",
+    "exportPageZip": "导出第 {page} 页 ZIP",
+    "renderingPageZip": "正在生成第 {page} 页 ZIP...",
+    "modeTable": "表格",
+    "modeGallery": "画廊",
+    "regionLabel": "地区与语言",
+    "seedLabel": "种子",
+    "seedPlaceholder": "输入种子",
+    "seedRandomizeTitle": "生成随机种子",
+    "likesLabel": "点赞",
+    "reviewsLabel": "影评",
+    "tableExpandHint": "点击任意条目展开预告片静帧、视频播放、点赞、影评与分季详情。",
+    "updatingLabel": "更新中",
+    "colIndex": "序号",
+    "colTitle": "片名",
+    "colActors": "演员",
+    "colYear": "年份",
+    "colGenre": "类型",
+    "directorLabel": "导演：",
+    "releaseLabel": "上映：",
+    "castLabel": "主演：",
+    "minutesUnit": "分钟",
+    "minutesShort": "分",
+    "secondsUnit": "秒",
+    "showingRecords": "显示第 {from}–{to} 条（第 {page} 页）",
+    "prevPage": "上一页",
+    "pageLabel": "页码",
+    "nextPage": "下一页",
+    "loadingCatalog": "正在生成影视目录...",
+    "errorCatalog": "无法加载目录：",
+    "loadingGallery": "正在编排画廊展示...",
+    "errorGallery": "无法加载画廊：",
+    "loadingMore": "向下滚动加载更多作品...",
+    "playTrailer": "播放预告片",
+    "freezeFrame": "静帧封面",
+    "synthesizingTrailer": "正在合成预告片画面与音轨...",
+    "trailerAlt": "{title} 预告片静帧",
+    "playTrailerAria": "播放 {title} 预告片",
+    "reviewsCountLabel": "{count} 条影评",
+    "reviewsTabLabel": "影评 ({count})",
+    "noReviewsText": "当前平均值下暂未生成评论。",
+    "exportErrorFallback": "导出预告片压缩包失败。"
+  }
+}

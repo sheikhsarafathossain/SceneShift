@@ -1,0 +1,56 @@
+services:
+  - type: web
+    name: sceneshift-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_URLS
+        value: http://0.0.0.0:10000
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: LOCALES_DIR
+        value: Resources/Locales
+      - key: TRAILER_PLATES_DIR
+        value: Resources/TrailerPlates
+      - key: DEFAULT_LOCALE
+        value: en-US
+      - key: DEFAULT_PAGE_SIZE
+        value: "20"
+      - key: MAX_PAGE_SIZE
+        value: "50"
+      - key: TRAILER_CACHE_DIR
+        value: cache/trailers
+      - key: TRAILER_DURATION_SECONDS
+        value: "7"
+      - key: TRAILER_WIDTH
+        value: "640"
+      - key: TRAILER_HEIGHT
+        value: "360"
+      - key: TRAILER_FPS
+        value: "24"
+      - key: FFMPEG_PATH
+        value: ""
+
+  - type: web
+    name: sceneshift-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false
+      - key: VITE_APP_NAME
+        value: SceneShift
+      - key: VITE_DEFAULT_LOCALE
+        value: en-US
+      - key: VITE_DEFAULT_SEED
+        value: "798234156201943"
+      - key: VITE_DEFAULT_LIKES_AVG
+        value: "0"
+      - key: VITE_DEFAULT_REVIEWS_AVG
+        value: "0"
+      - key: VITE_PAGE_SIZE
+        value: "20"
