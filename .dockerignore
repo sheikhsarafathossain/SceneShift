@@ -1,0 +1,14 @@
+.git/
+frontend/
+node_modules/
+**/node_modules/
+backend/bin/
+backend/obj/
+backend/cache/
+.env
+**/.env
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
