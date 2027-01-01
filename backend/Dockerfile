@@ -20,5 +20,17 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 COPY --from=build /app/publish ./
 
+ENV LOCALES_DIR=Resources/Locales \
+    TRAILER_PLATES_DIR=Resources/TrailerPlates \
+    DEFAULT_LOCALE=en-US \
+    DEFAULT_PAGE_SIZE=20 \
+    MAX_PAGE_SIZE=50 \
+    TRAILER_CACHE_DIR=cache/trailers \
+    TRAILER_DURATION_SECONDS=7 \
+    TRAILER_WIDTH=640 \
+    TRAILER_HEIGHT=360 \
+    TRAILER_FPS=24 \
+    FFMPEG_PATH=""
+
 EXPOSE 10000
 ENTRYPOINT ["sh", "-c", "export ASPNETCORE_URLS=\"http://0.0.0.0:${PORT:-10000}\" && exec dotnet SceneShift.Api.dll"]
